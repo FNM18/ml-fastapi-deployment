@@ -77,7 +77,7 @@ Run the training script:
 
 ```bash
 python model/train.py
-
+```
 
 
 
@@ -115,7 +115,10 @@ POST /predict
 #### Request body:
 ```
 {
-  "features": [0.42, 1.7, 3.1, 0.9]
+  "temperature": 12.3,
+  "pressure": 5.0,
+  "vibration": 2.3,
+  "humidity": 63
 }
 ```
 

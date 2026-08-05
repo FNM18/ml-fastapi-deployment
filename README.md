@@ -42,13 +42,16 @@ project-2-ml-api/
 ├── data/
 │ └── sample_data.csv
 │
-├── model/
+├── training/
 │ ├── train.py # Model training script
-│ ├── model.py # PyTorch model definition
-│ └── model.pt # Saved model artifact
+│ └── model.py # PyTorch model definition
 │
 ├── api/
-│ └── main.py # FastAPI application
+│ ├── main.py # FastAPI application
+│ └── schema.py # Model schema
+│
+├── artifacts/
+│ └── model.pt # Saved model artifact
 │
 ├── requirements.txt
 ├── Dockerfile
